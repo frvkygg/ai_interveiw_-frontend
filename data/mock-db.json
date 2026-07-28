@@ -1,0 +1,180 @@
+{
+  "users": [
+    {
+      "id": "user-1",
+      "name": "Mira Carson",
+      "email": "mira@example.com",
+      "password": "password123"
+    },
+    {
+      "id": "user-2",
+      "name": "Jordan Ray",
+      "email": "jordan@example.com",
+      "password": "interview2025"
+    }
+  ],
+  "features": [
+    {
+      "id": "feature-1",
+      "title": "Mock Interviews",
+      "description": "Practice with real interview-style questions and AI feedback."
+    },
+    {
+      "id": "feature-2",
+      "title": "Skill Progress",
+      "description": "Track your readiness across behavioral, technical, and design topics."
+    },
+    {
+      "id": "feature-3",
+      "title": "History & Insights",
+      "description": "Review completed sessions and improvement suggestions at a glance."
+    }
+  ],
+  "progress": [
+    {
+      "id": "progress-1",
+      "userId": "user-1",
+      "category": "Behavioral",
+      "completion": 78,
+      "lastUpdated": "2026-07-20"
+    },
+    {
+      "id": "progress-2",
+      "userId": "user-1",
+      "category": "Coding",
+      "completion": 64,
+      "lastUpdated": "2026-07-21"
+    },
+    {
+      "id": "progress-3",
+      "userId": "user-2",
+      "category": "System Design",
+      "completion": 52,
+      "lastUpdated": "2026-07-19"
+    }
+  ],
+  "history": [
+    {
+      "id": "history-1",
+      "userId": "user-1",
+      "title": "Behavioral mock interview",
+      "date": "2026-07-18",
+      "result": "Strong",
+      "note": "Good STAR structure, refine follow-up answers."
+    },
+    {
+      "id": "history-2",
+      "userId": "user-1",
+      "title": "Coding challenge",
+      "date": "2026-07-17",
+      "result": "Needs improvement",
+      "note": "Practice pair-programming explanations and edge cases."
+    },
+    {
+      "id": "history-3",
+      "userId": "user-2",
+      "title": "System design prep",
+      "date": "2026-07-16",
+      "result": "Solid",
+      "note": "More diagrams will help the final answer."
+    }
+  ],
+  "tests": [
+    {
+      "id": "test-1",
+      "title": "Behavioral Round",
+      "category": "Behavioral",
+      "description": "Structure your stories with STAR and reflect on your experience.",
+      "duration": "25 min"
+    },
+    {
+      "id": "test-2",
+      "title": "Coding Interview",
+      "category": "Coding",
+      "description": "Solve a timed algorithm problem and explain your tradeoffs.",
+      "duration": "35 min"
+    },
+    {
+      "id": "test-3",
+      "title": "System Design",
+      "category": "Design",
+      "description": "Walk through architecture and scaling decisions for a product feature.",
+      "duration": "40 min"
+    }
+  ],
+  "services": [
+    {
+      "id": "service-1",
+      "title": "Resume Review",
+      "description": "Get expert feedback on your resume and optimize it for technical and product roles.",
+      "cta": "Improve resume"
+    },
+    {
+      "id": "service-2",
+      "title": "Career Roadmap",
+      "description": "Receive a personalized preparation plan based on your strengths and goals.",
+      "cta": "See roadmap"
+    }
+  ],
+  "results": [
+    {
+      "id": "result-1",
+      "userId": "user-1",
+      "title": "Behavioral Round",
+      "date": "2026-07-18",
+      "successRate": 82,
+      "confidence": 75,
+      "score": 78
+    },
+    {
+      "id": "result-2",
+      "userId": "user-1",
+      "title": "Coding Interview",
+      "date": "2026-07-17",
+      "successRate": 68,
+      "confidence": 60,
+      "score": 64
+    },
+    {
+      "id": "result-3",
+      "userId": "user-2",
+      "title": "System Design",
+      "date": "2026-07-16",
+      "successRate": 72,
+      "confidence": 65,
+      "score": 70
+    }
+  ],
+  "membership": [
+    {
+      "id": "tier-1",
+      "title": "Starter",
+      "price": "$9/mo",
+      "benefits": [
+        "Weekly mock test access",
+        "Basic performance analytics",
+        "AI feedback review"
+      ]
+    },
+    {
+      "id": "tier-2",
+      "title": "Pro",
+      "price": "$19/mo",
+      "benefits": [
+        "Unlimited mock tests",
+        "Confidence and skill reports",
+        "Personalized study plan"
+      ]
+    },
+    {
+      "id": "tier-3",
+      "title": "Premium",
+      "price": "$29/mo",
+      "benefits": [
+        "1:1 coaching session",
+        "Premium question library",
+        "Priority support"
+      ]
+    }
+  ]
+}
